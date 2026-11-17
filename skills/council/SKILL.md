@@ -23,6 +23,12 @@ three providers, report it instead of substituting. If a named member is
 unavailable, report it and do not substitute; if the instructions mark that
 member as optional (for example "if available"), run without it and say so.
 
+Run council from a full-access thread when possible. Start OpenAI delegates
+(GPT Sol) with `runtimeMode: "auto"`, because the org does not allow OpenAI
+models on full-access. Leave `runtimeMode` unset for all other delegates so
+they inherit full-access and do not ask for approvals. If the parent thread is
+on auto, say that the saia delegates will ask for approvals.
+
 Give each delegate the request and relevant context. For review or feedback,
 keep their work read-only. Collect their responses and summarize the useful
 findings, disagreements, and recommended next steps.
