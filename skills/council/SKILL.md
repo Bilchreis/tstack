@@ -68,3 +68,28 @@ outcome.
 
 Do not let repeated reviews result in scope creep. It is your job to fight to
 keep scope limited.
+
+## Fast and slow councils
+
+The user's instructions may define a fast lineup and a slow lineup. Plain
+"council" and "fast council" use the fast lineup. "Slow council" uses the slow
+lineup and runs unattended, often overnight, so it follows these rules:
+
+- Do not ask the user anything or wait for their input until the council
+  converges. Make the choices a council needs yourself, and prefer the
+  conservative, reversible option. Do not make scope or product decisions
+  that are the user's to make, such as removing a feature. List them as open
+  questions in the final report instead.
+- Wait for slow members; that is the point of this mode. Do not treat them as
+  non-blocking. If a member is still running 3 hours after the round's other
+  members finished, or its run fails, cancel it if needed, record `no result`
+  for that round, and continue without it. If a member hits a usage limit,
+  finish the round without it and say so.
+- Stop when a round brings no new substantive finding, or when every member
+  scores at least 8.5/10. Stop after 5 rounds in any case, and report what is
+  still open.
+- Make fixes on a branch or in a worktree and commit locally. Do not push,
+  open or edit a PR, or comment on GitHub until the user approves.
+- End with a morning report: rounds and scores, the findings you fixed and
+  who raised them, rejected findings with the reasons, members that failed or
+  timed out, and open questions for the user.
